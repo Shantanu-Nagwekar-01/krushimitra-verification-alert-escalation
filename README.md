@@ -167,11 +167,17 @@ Main project repository:
 https://github.com/loop-hackathon/krushi-mitra
 
 ---
+## Screenshots
 
+| OCR Upload and Verification | Saved Scheme Page and SMS Alert | Application Status and Escalation Service |
+|-------------|-------------|-------------|
+| ![Upload_Document_Page](./screenshots/upload_doc_page_ss.jpeg)  | ![Saved_scheme_Page](./screenshots/saved_scheme_page_ss.jpeg) | ![application_status_page](./screenshots/application_status_page_ss.jpeg) |
+| ![Upload_landrecord](./screenshots/upload_doc_landrec_ss.jpeg)  | ![deadline_sms_received_ss](./screenshots/deadline_sms_received_ss.jpeg) | ![escalation_call_ss](./screenshots/escalation_call_ss.jpeg) |
+
+---
 ## License
 
 This repository is provided for educational and demonstration purposes.
-
 
 ---
 
